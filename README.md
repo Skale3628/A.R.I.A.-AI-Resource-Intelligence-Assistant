@@ -1,3 +1,17 @@
+<p align="center">
+  <img
+    src="./assets/banner.png"
+    alt="A.R.I.A. Banner"
+    width="100%"
+  />
+</p>
+
+<h1 align="center">A.R.I.A.</h1>
+
+<p align="center">
+  <b>AI Resource & Intelligence Assistant</b><br>
+  <i>Intelligent Support. Human-Centered HR.</i>
+</p>
 # A.R.I.A. — AI-Powered HR Intelligence & Employee Support Platform
 
 > **AI Resource & Intelligence Assistant — an intelligent HR ecosystem for employees and HR teams.**
